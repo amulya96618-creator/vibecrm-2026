@@ -3,6 +3,7 @@ import { Printer } from 'lucide-react';
 import { api } from '../api.js';
 import { formatCurrency, formatDate } from '../utils.js';
 import { Modal } from '../components/Modal.jsx';
+import { BrandLogo } from '../components/BrandLogo.jsx';
 
 export function QuotationPrintModal({ quoteId, onClose, onToast }) {
   const [quote, setQuote] = useState(null);
@@ -38,10 +39,13 @@ export function QuotationPrintModal({ quoteId, onClose, onToast }) {
 
           <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
             <div className="flex flex-wrap items-start justify-between gap-4 border-b border-slate-200 pb-6">
-              <div>
-                <p className="text-xl font-extrabold text-indigo-700">VibeCRM Solutions</p>
-                <p className="text-xs text-slate-500">Demo Company • Fictional Data Only</p>
-                <p className="mt-1 text-xs text-slate-500">sales@vibecrm.example</p>
+              <div className="flex items-start gap-3">
+                <BrandLogo size={40} />
+                <div>
+                  <p className="text-xl font-extrabold text-teal-700">VibeCRM Solutions</p>
+                  <p className="text-xs text-slate-500">Demo Company • Fictional Data Only</p>
+                  <p className="mt-1 text-xs text-slate-500">sales@vibecrm.example</p>
+                </div>
               </div>
               <div className="text-right">
                 <p className="text-xs font-semibold uppercase tracking-widest text-slate-400">Quotation</p>

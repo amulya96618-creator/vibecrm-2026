@@ -109,14 +109,14 @@ export function CustomersPage({ onToast }) {
       ) : (
         <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {customers.map((c) => (
-            <div key={c.id} className="card flex flex-col justify-between p-5 transition hover:border-indigo-300 hover:shadow-md">
+            <div key={c.id} className="card flex flex-col justify-between p-5 transition hover:border-teal-300 hover:shadow-md">
               <div>
                 <div className="flex items-start justify-between gap-2">
                   <div>
                     <h3 className="text-base font-bold text-slate-900">{c.name}</h3>
                     <p className="text-sm text-slate-500">{c.company || 'Individual account'}</p>
                   </div>
-                  <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 text-[11px] font-semibold text-indigo-700">
+                  <span className="rounded-full bg-teal-50 px-2.5 py-0.5 text-[11px] font-semibold text-teal-700">
                     #{c.id}
                   </span>
                 </div>

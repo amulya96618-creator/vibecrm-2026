@@ -152,7 +152,7 @@ export function CustomerDetailModal({ customerId, onClose, onChanged, onToast })
                 {detail.activities.map((a) => (
                   <li key={a.id} className="py-2.5">
                     <div className="flex items-center justify-between text-xs">
-                      <span className="font-semibold text-indigo-600">{a.activity_type}</span>
+                      <span className="font-semibold text-teal-600">{a.activity_type}</span>
                       <span className="text-slate-400">{formatDateTime(a.created_at)}</span>
                     </div>
                     <p className="text-sm font-medium text-slate-900">{a.summary}</p>

@@ -6,8 +6,8 @@ import { LeadDetailModal } from './LeadDetailModal.jsx';
 
 const STAGE_ACCENTS = {
   New: 'border-t-sky-500',
-  Contacted: 'border-t-indigo-500',
-  Qualified: 'border-t-violet-500',
+  Contacted: 'border-t-teal-500',
+  Qualified: 'border-t-cyan-500',
   Quotation: 'border-t-amber-500',
   Won: 'border-t-emerald-500',
   Lost: 'border-t-rose-500',
@@ -108,14 +108,14 @@ export function PipelinePage({ onToast, onOpenQuoteForLead }) {
                       key={lead.id}
                       draggable
                       onDragStart={() => setDraggingId(lead.id)}
-                      className="cursor-grab rounded-lg border border-slate-200 bg-white p-3 shadow-sm transition hover:border-indigo-300 hover:shadow active:cursor-grabbing"
+                      className="cursor-grab rounded-lg border border-slate-200 bg-white p-3 shadow-sm transition hover:border-teal-300 hover:shadow active:cursor-grabbing"
                     >
                       <button
                         type="button"
                         onClick={() => setSelectedLeadId(lead.id)}
                         className="w-full text-left"
                       >
-                        <p className="text-sm font-semibold text-slate-900 hover:text-indigo-600">{lead.title}</p>
+                        <p className="text-sm font-semibold text-slate-900 hover:text-teal-600">{lead.title}</p>
                         <p className="text-xs text-slate-500">
                           {lead.contact_name}{lead.company ? ` • ${lead.company}` : ''}
                         </p>

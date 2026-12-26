@@ -202,7 +202,7 @@ export function LeadsPage({ onToast, onOpenQuoteForLead }) {
                         <button
                           type="button"
                           onClick={() => setSelectedLeadId(lead.id)}
-                          className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-600"
+                          className="rounded-lg p-1.5 text-slate-500 hover:bg-teal-50 hover:text-teal-600"
                           title="View & manage lead"
                         >
                           <Eye className="h-4 w-4" />

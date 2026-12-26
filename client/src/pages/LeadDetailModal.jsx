@@ -194,7 +194,7 @@ export function LeadDetailModal({ leadId, onClose, onChanged, onToast, onOpenQuo
                 <FileText className="h-3.5 w-3.5" /> Create Quote
               </button>
               <button type="button" onClick={() => runAi('summary')} className="btn-secondary text-xs">
-                <Sparkles className="h-3.5 w-3.5 text-indigo-600" /> AI Summary
+                <Sparkles className="h-3.5 w-3.5 text-teal-600" /> AI Summary
               </button>
               <button type="button" onClick={convertToCustomer} className="btn-primary text-xs">
                 <UserCheck className="h-3.5 w-3.5" />
@@ -217,7 +217,7 @@ export function LeadDetailModal({ leadId, onClose, onChanged, onToast, onOpenQuo
                 onClick={() => setTab(t.id)}
                 className={`border-b-2 px-3 py-2 text-sm font-medium transition ${
                   tab === t.id
-                    ? 'border-indigo-600 text-indigo-600'
+                    ? 'border-teal-600 text-teal-600'
                     : 'border-transparent text-slate-500 hover:text-slate-900'
                 }`}
               >
@@ -320,7 +320,7 @@ export function LeadDetailModal({ leadId, onClose, onChanged, onToast, onOpenQuo
                 {detail.activities.map((act) => (
                   <li key={act.id} className="py-3">
                     <div className="flex items-center justify-between text-xs">
-                      <span className="font-semibold text-indigo-600">{act.activity_type}</span>
+                      <span className="font-semibold text-teal-600">{act.activity_type}</span>
                       <span className="text-slate-400">{formatDateTime(act.created_at)}</span>
                     </div>
                     <p className="mt-0.5 text-sm font-semibold text-slate-900">{act.summary}</p>
@@ -393,9 +393,9 @@ export function LeadDetailModal({ leadId, onClose, onChanged, onToast, onOpenQuo
               {aiLoading && <p className="text-sm text-slate-500">Generating suggestion...</p>}
 
               {aiResult && (
-                <div className="rounded-xl border border-indigo-200 bg-indigo-50/60 p-4">
+                <div className="rounded-xl border border-teal-200 bg-teal-50/60 p-4">
                   <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-                    <span className="rounded-full bg-indigo-100 px-2.5 py-0.5 text-xs font-semibold text-indigo-700">
+                    <span className="rounded-full bg-teal-100 px-2.5 py-0.5 text-xs font-semibold text-teal-700">
                       {aiResult.providerLabel}
                     </span>
                     <button type="button" onClick={copyAiText} className="btn-secondary py-1 text-xs">

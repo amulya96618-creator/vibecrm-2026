@@ -122,7 +122,7 @@ export function TasksPage({ onToast, onOverdueChange }) {
               onClick={() => setFilter(tab.id)}
               className={`inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-sm font-medium transition ${
                 active
-                  ? 'border-indigo-600 bg-indigo-600 text-white shadow-sm'
+                  ? 'border-teal-600 bg-teal-600 text-white shadow-sm'
                   : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
               }`}
             >

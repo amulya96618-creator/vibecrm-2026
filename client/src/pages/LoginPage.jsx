@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ShieldCheck, Sparkles, Kanban, FileText } from 'lucide-react';
 import { useAuth } from '../context/AuthContext.jsx';
+import { BrandLogo } from '../components/BrandLogo.jsx';
 
 const DEMO_ACCOUNTS = [
   { role: 'Business Owner', email: 'owner@democrm.local', password: 'Owner@123', badge: 'Full access' },
@@ -45,22 +46,20 @@ export function LoginPage() {
   return (
     <div className="flex min-h-screen flex-col lg:flex-row">
       {/* Left Brand Panel */}
-      <div className="flex flex-col justify-between bg-gradient-to-br from-indigo-700 via-indigo-800 to-purple-900 p-8 text-white lg:w-[46%] lg:p-12">
+      <div className="flex flex-col justify-between bg-gradient-to-br from-teal-700 via-emerald-800 to-slate-900 p-8 text-white lg:w-[46%] lg:p-12">
         <div>
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/15 text-base font-extrabold backdrop-blur">
-              VC
-            </div>
+            <BrandLogo size={44} className="shadow-lg ring-2 ring-white/20 rounded-2xl" />
             <div>
               <p className="text-lg font-bold leading-tight">VibeCRM</p>
-              <p className="text-xs text-indigo-200">Vibeathon E2E 2026 • Demo Edition</p>
+              <p className="text-xs text-teal-100">Vibeathon E2E 2026 • Demo Edition</p>
             </div>
           </div>
 
           <h1 className="mt-10 text-3xl font-extrabold leading-tight sm:text-4xl">
             Stop losing sales enquiries across spreadsheets & chats.
           </h1>
-          <p className="mt-4 max-w-md text-sm leading-relaxed text-indigo-100">
+          <p className="mt-4 max-w-md text-sm leading-relaxed text-teal-100">
             Track leads, follow-ups, pipeline stages, quotations, and customer records in one responsive workspace with built-in AI assistance.
           </p>
 
@@ -72,14 +71,14 @@ export function LoginPage() {
               { icon: Sparkles, text: 'AI lead summaries & drafts' },
             ].map(({ icon: Icon, text }) => (
               <div key={text} className="flex items-center gap-2.5 rounded-lg bg-white/10 px-3.5 py-2.5 text-sm font-medium">
-                <Icon className="h-4 w-4 text-indigo-200" />
+                <Icon className="h-4 w-4 text-teal-200" />
                 {text}
               </div>
             ))}
           </div>
         </div>
 
-        <p className="mt-10 text-xs text-indigo-200/80">
+        <p className="mt-10 text-xs text-teal-200/80">
           All accounts and records use fictional synthetic demo data only.
         </p>
       </div>
@@ -169,7 +168,7 @@ export function LoginPage() {
                   New here?{' '}
                   <button
                     type="button"
-                    className="font-semibold text-indigo-600 hover:underline"
+                    className="font-semibold text-teal-600 hover:underline"
                     onClick={() => {
                       setMode('register');
                       setError('');
@@ -183,7 +182,7 @@ export function LoginPage() {
                   Already have an account?{' '}
                   <button
                     type="button"
-                    className="font-semibold text-indigo-600 hover:underline"
+                    className="font-semibold text-teal-600 hover:underline"
                     onClick={() => {
                       setMode('login');
                       setError('');
@@ -207,7 +206,7 @@ export function LoginPage() {
                     key={acc.email}
                     type="button"
                     onClick={() => fillDemo(acc)}
-                    className="flex w-full items-center justify-between rounded-lg border border-slate-200 px-3 py-2 text-left text-xs transition hover:border-indigo-300 hover:bg-indigo-50/50"
+                    className="flex w-full items-center justify-between rounded-lg border border-slate-200 px-3 py-2 text-left text-xs transition hover:border-teal-300 hover:bg-teal-50/50"
                   >
                     <span>
                       <span className="font-semibold text-slate-900">{acc.role}</span>

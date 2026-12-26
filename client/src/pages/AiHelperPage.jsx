@@ -80,11 +80,11 @@ export function AiHelperPage({ onToast }) {
       </div>
 
       {aiStatus && (
-        <div className="flex items-start gap-3 rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm text-indigo-900">
-          <Info className="mt-0.5 h-5 w-5 shrink-0 text-indigo-600" />
+        <div className="flex items-start gap-3 rounded-xl border border-teal-200 bg-teal-50 px-4 py-3 text-sm text-teal-900">
+          <Info className="mt-0.5 h-5 w-5 shrink-0 text-teal-600" />
           <div>
             <p className="font-semibold">Active mode: {aiStatus.providerLabel}</p>
-            <p className="text-xs text-indigo-700">{aiStatus.note}</p>
+            <p className="text-xs text-teal-700">{aiStatus.note}</p>
           </div>
         </div>
       )}
@@ -137,7 +137,7 @@ export function AiHelperPage({ onToast }) {
         <div className="card space-y-3 p-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2">
-              <span className="rounded-full bg-indigo-100 px-2.5 py-0.5 text-xs font-semibold text-indigo-700">
+              <span className="rounded-full bg-teal-100 px-2.5 py-0.5 text-xs font-semibold text-teal-700">
                 {result.providerLabel}
               </span>
               <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-semibold text-amber-800">

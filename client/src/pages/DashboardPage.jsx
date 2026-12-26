@@ -25,8 +25,8 @@ import { StatusBadge } from '../components/StatusBadge.jsx';
 
 const STAGE_COLORS = {
   New: '#0284c7',
-  Contacted: '#4f46e5',
-  Qualified: '#7c3aed',
+  Contacted: '#0d9488',
+  Qualified: '#0891b2',
   Quotation: '#d97706',
   Won: '#059669',
   Lost: '#e11d48',
@@ -111,7 +111,7 @@ export function DashboardPage({ onNavigate, onOverdueChange }) {
       value: formatCurrency(kpis.won_value),
       sub: `Pipeline: ${formatCurrency(kpis.pipeline_value)}`,
       icon: IndianRupee,
-      accent: 'bg-indigo-50 text-indigo-600',
+      accent: 'bg-teal-50 text-teal-600',
       onClick: () => onNavigate('quotations'),
     },
   ];
@@ -141,7 +141,7 @@ export function DashboardPage({ onNavigate, onOverdueChange }) {
             key={label}
             type="button"
             onClick={onClick}
-            className="card flex items-start justify-between p-5 text-left transition hover:border-indigo-300 hover:shadow-md"
+            className="card flex items-start justify-between p-5 text-left transition hover:border-teal-300 hover:shadow-md"
           >
             <div>
               <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">{label}</p>
@@ -158,7 +158,7 @@ export function DashboardPage({ onNavigate, onOverdueChange }) {
       {/* Secondary summary bar */}
       <div className="grid gap-4 sm:grid-cols-3">
         <div className="card flex items-center gap-3 px-4 py-3">
-          <Building2 className="h-5 w-5 text-indigo-600" />
+          <Building2 className="h-5 w-5 text-teal-600" />
           <div>
             <p className="text-xs text-slate-500">Active Customers</p>
             <p className="text-lg font-bold text-slate-900">{kpis.total_customers}</p>
@@ -174,7 +174,7 @@ export function DashboardPage({ onNavigate, onOverdueChange }) {
           </div>
         </div>
         <div className="card flex items-center gap-3 px-4 py-3">
-          <IndianRupee className="h-5 w-5 text-purple-600" />
+          <IndianRupee className="h-5 w-5 text-emerald-600" />
           <div>
             <p className="text-xs text-slate-500">Total Quoted ({kpis.total_quotations})</p>
             <p className="text-lg font-bold text-slate-900">{formatCurrency(kpis.total_quoted_value)}</p>
@@ -219,7 +219,7 @@ export function DashboardPage({ onNavigate, onOverdueChange }) {
                 <YAxis tick={{ fontSize: 11, fill: '#475569' }} />
                 <Tooltip formatter={(val) => formatCurrency(val)} />
                 <Bar dataKey="won_value" name="Won Value" fill="#059669" radius={[4, 4, 0, 0]} />
-                <Bar dataKey="pipeline_value" name="Active Pipeline" fill="#6366f1" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="pipeline_value" name="Active Pipeline" fill="#0d9488" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -231,7 +231,7 @@ export function DashboardPage({ onNavigate, onOverdueChange }) {
         <div className="card p-5">
           <div className="mb-3 flex items-center justify-between">
             <h2 className="text-base font-bold text-slate-900">Overdue & Due Today</h2>
-            <button type="button" onClick={() => onNavigate('tasks')} className="text-xs font-semibold text-indigo-600 hover:underline">
+            <button type="button" onClick={() => onNavigate('tasks')} className="text-xs font-semibold text-teal-600 hover:underline">
               View all tasks
             </button>
           </div>
@@ -268,7 +268,7 @@ export function DashboardPage({ onNavigate, onOverdueChange }) {
               {data.recentActivities.map((act) => (
                 <li key={act.id} className="py-2.5">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="text-xs font-semibold text-indigo-600">{act.activity_type}</span>
+                    <span className="text-xs font-semibold text-teal-600">{act.activity_type}</span>
                     <span className="text-[11px] text-slate-400">{formatDateTime(act.created_at)}</span>
                   </div>
                   <p className="text-sm font-medium text-slate-900">{act.summary}</p>

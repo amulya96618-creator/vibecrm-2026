@@ -32,7 +32,7 @@ export default function App() {
     return (
       <div className="flex min-h-screen items-center justify-center bg-slate-50">
         <div className="text-center">
-          <div className="mx-auto h-10 w-10 animate-spin rounded-full border-4 border-indigo-200 border-t-indigo-600" />
+          <div className="mx-auto h-10 w-10 animate-spin rounded-full border-4 border-teal-200 border-t-teal-600" />
           <p className="mt-3 text-sm font-medium text-slate-600">Loading VibeCRM...</p>
         </div>
       </div>

@@ -103,7 +103,7 @@ export function QuotationsPage({ onToast, prefillLead, onClearPrefill }) {
               <tbody className="divide-y divide-slate-100 bg-white">
                 {quotations.map((q) => (
                   <tr key={q.id} className="transition hover:bg-slate-50">
-                    <td className="px-4 py-3 font-mono text-xs font-semibold text-indigo-700">{q.quote_number}</td>
+                    <td className="px-4 py-3 font-mono text-xs font-semibold text-teal-700">{q.quote_number}</td>
                     <td className="px-4 py-3">
                       <p className="font-semibold text-slate-900">{q.title}</p>
                       <p className="text-xs text-slate-500">
@@ -120,7 +120,7 @@ export function QuotationsPage({ onToast, prefillLead, onClearPrefill }) {
                         <button
                           type="button"
                           onClick={() => setPrintQuoteId(q.id)}
-                          className="rounded-lg p-1.5 text-slate-500 hover:bg-indigo-50 hover:text-indigo-600"
+                          className="rounded-lg p-1.5 text-slate-500 hover:bg-teal-50 hover:text-teal-600"
                           title="Preview & Print PDF"
                         >
                           <Printer className="h-4 w-4" />
